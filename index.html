@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joel Shiju | Portfolio</title>
+  <!-- <link rel="stylesheet" href="output.css"> -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+  <style>
+    .fade-in {
+      @apply opacity-0 transition-opacity duration-700;
+    }
+    .fade-in.show {
+      @apply opacity-100;
+    }
+    .typed-cursor {
+      font-weight: 400;
+      font-size: inherit;
+      color: inherit; /* Cursor matches text color */
+      animation: blink 0.7s infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    /* Underline animation for nav links */
+    .nav-link {
+      position: relative;
+      display: inline-block;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 0;
+      height: 2px;
+      background-color: #60a5fa; /* Tailwind blue-400 */
+      transition: width 0.3s ease;
+    }
+    .nav-link:hover::after {
+      width: 100%;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-sans">
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-black bg-opacity-90 p-4 flex justify-between items-center shadow-lg z-50">
+    <h1 class="text-2xl font-bold text-blue-400">Joel Shiju</h1>
+    <ul class="hidden md:flex space-x-6 text-white items-center">
+      <li><a href="#about" class="nav-link hover:text-blue-400">About</a></li>
+      <li><a href="#skills" class="nav-link hover:text-blue-400">Skills</a></li>
+      <li><a href="#projects" class="nav-link hover:text-blue-400">Projects</a></li>
+      <li><a href="#contact" class="nav-link hover:text-blue-400">Contact</a></li>
+    </ul>
+    <!-- Mobile Menu -->
+    <div class="md:hidden">
+      <button id="mobile-menu-button" class="text-white focus:outline-none hover:text-blue-400 transition-colors">☰</button>
+      <div id="mobile-menu" class="hidden absolute right-4 mt-2 w-48 bg-gray-950 rounded-lg shadow-lg p-4 space-y-4">
+        <a href="#about" class="block nav-link hover:text-blue-400">About</a>
+        <a href="#skills" class="block nav-link hover:text-blue-400">Skills</a>
+        <a href="#projects" class="block nav-link hover:text-blue-400">Projects</a>
+        <a href="#contact" class="block nav-link hover:text-blue-400">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-4 gap-10">
+    <!-- Text Content -->
+    <div>
+      <h2 class="text-4xl md:text-6xl font-bold mb-4">
+        <span id="typed-text" class="text-blue-400 fade-in"></span>
+      </h2>
+      <p class="text-lg md:text-xl text-gray-300 max-w-2xl">Bachelor of Computer Applications Graduate passionate about building software solutions with modern technologies.</p>
+      <a href="#projects" class="mt-6 inline-block px-6 py-3 bg-blue-500 rounded-2xl text-white font-medium hover:bg-blue-600 transition">View My Work</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-6 bg-black text-center">
+    <h2 class="text-3xl font-bold text-blue-400 mb-6">About Me</h2>
+    <div class="flex flex-col items-center gap-6 max-w-5xl mx-auto">
+      <img src="assets/images/1739385884882.jpg" alt="Joel Shiju" class="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover shadow-lg border-4 border-blue-500" />
+      <p class="max-w-3xl text-gray-300 text-lg">I graduated in May 2025 with a <span class="text-white font-semibold">Bachelor of Computer Applications</span> from <span class="text-white font-semibold">St. George College Vazhakulam</span>, affiliated to <span class="text-white font-semibold">MG University Kottayam</span>. I enjoy coding, problem solving, and building efficient solutions. I also completed a project-based internship on Python Django at <span class="text-white font-semibold">Progressive Cybernetics Pvt. Ltd.</span> from December 2024 to April 2025, during which I developed my main project.</p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 px-6 bg-gray-900 text-center">
+    <h2 class="text-3xl font-bold text-blue-400 mb-6">Skills</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto text-gray-300">
+      <span class="bg-black p-4 rounded-2xl shadow transition duration-300 hover:bg-blue-500 hover:text-white transform hover:-translate-y-1">HTML</span>
+      <span class="bg-black p-4 rounded-2xl shadow transition duration-300 hover:bg-blue-500 hover:text-white transform hover:-translate-y-1">CSS</span>
+      <span class="bg-black p-4 rounded-2xl shadow transition duration-300 hover:bg-blue-500 hover:text-white transform hover:-translate-y-1">JavaScript</span>
+      <span class="bg-black p-4 rounded-2xl shadow transition duration-300 hover:bg-blue-500 hover:text-white transform hover:-translate-y-1">Bootstrap</span>
+      <span class="bg-black p-4 rounded-2xl shadow transition duration-300 hover:bg-blue-500 hover:text-white transform hover:-translate-y-1">TailwindCSS</span>
+      <span class="bg-black p-4 rounded-2xl shadow transition duration-300 hover:bg-blue-500 hover:text-white transform hover:-translate-y-1">PHP</span>
+      <span class="bg-black p-4 rounded-2xl shadow transition duration-300 hover:bg-blue-500 hover:text-white transform hover:-translate-y-1">Django</span>
+      <span class="bg-black p-4 rounded-2xl shadow transition duration-300 hover:bg-blue-500 hover:text-white transform hover:-translate-y-1">MySQL</span>
+      <span class="bg-black p-4 rounded-2xl shadow transition duration-300 hover:bg-blue-500 hover:text-white transform hover:-translate-y-1">SQLite</span>
+      <span class="bg-black p-4 rounded-2xl shadow transition duration-300 hover:bg-blue-500 hover:text-white transform hover:-translate-y-1">Python</span>
+      <span class="bg-black p-4 rounded-2xl shadow transition duration-300 hover:bg-blue-500 hover:text-white transform hover:-translate-y-1">Java</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 px-6 bg-black text-center">
+    <h2 class="text-3xl font-bold text-blue-400 mb-6">Projects</h2>
+    <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+      <!-- Mini Project -->
+      <div class="bg-gray-900 p-6 rounded-2xl shadow-lg text-left transition duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:shadow-blue-500/30">
+        <h3 class="text-xl font-semibold text-white mb-3">Mini Project - Software Finder</h3>
+        <p class="text-gray-300 mb-3">Developed a web application that allows users to search, explore, and review verified software from trusted companies. Implemented features for secure user registration, software categorization, and redirection to official download sources. Integrated an admin panel for managing software listings, user reviews, and company verification.</p>
+        <p class="text-sm text-gray-400">Tech Stack: HTML, CSS, JavaScript, Bootstrap, PHP, MySQL</p>
+      </div>
+      <!-- Main Project -->
+      <div class="bg-gray-900 p-6 rounded-2xl shadow-lg text-left transition duration-300 transform hover:-translate-y-2 hover:shadow-xl hover:shadow-blue-500/30">
+        <h3 class="text-xl font-semibold text-white mb-3">Main Project - DestinKerala</h3>
+        <p class="text-gray-300 mb-3">Built a user-friendly web application using Django that allows travelers to explore tourist destinations across Kerala and book curated tour packages from verified travel agencies. Implemented features for destination filtering, detailed location pages, and booking integration. Developed an admin interface for managing agencies, destinations, and packages. This project was developed as part of a project-based internship on Python Django at Progressive Cybernetics Pvt. Ltd. between December 2024 and April 2025.</p>
+        <p class="text-sm text-gray-400">Tech Stack: HTML, CSS, JavaScript, Bootstrap, Django, SQLite</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-6 bg-gray-900 text-center">
+    <h2 class="text-3xl font-bold text-blue-400 mb-6">Contact Me</h2>
+    <p class="text-gray-300 mb-6">Feel free to reach out for collaborations or opportunities.</p>
+    <div class="space-y-3">
+      <p class="text-gray-300">📧 Email: <a href="mailto:joelshiju9431@gmail.com" class="text-blue-400 hover:underline">joelshiju9431@gmail.com</a></p>
+      <p class="text-gray-300">📱 Mobile: <a href="tel:+916282433183" class="text-blue-400 hover:underline">+91 6282433183</a></p>
+      <p class="text-gray-300">🏠 Address: Chandanaparambil House, Kunnackal P.O, Valakom, Ernakulam, Kerala, India, Pin: 682316</p>
+      <p class="text-gray-300">🔗 LinkedIn: <a href="https://linkedin.com/in/joel-shiju-0886a8227" target="_blank" class="text-blue-400 hover:underline">linkedin.com/in/joel-shiju-0886a8227</a></p>
+      <p class="text-gray-300">💻 GitHub: <a href="https://github.com/JoelShiju" target="_blank" class="text-blue-400 hover:underline">github.com/JoelShiju</a></p>
+    </div>
+    <div class="mt-6">
+      <a href="assets/documents/JoelShiju.pdf" download class="px-6 py-3 bg-blue-500 rounded-2xl text-white font-medium hover:bg-blue-600 transition">Download Resume</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 bg-black text-center text-gray-400 text-sm">
+    © 2025 Joel Shiju. All Rights Reserved.
+  </footer>
+
+  <!-- Typed.js Script -->
+  <script>
+    var typed = new Typed('#typed-text', {
+      strings: ["Hi, I'm Joel Shiju", "Web Developer"],
+      typeSpeed: 70,
+      backSpeed: 40,
+      backDelay: 1500,
+      loop: true,
+      showCursor: true,
+      cursorChar: '|',
+      preStringTyped: function() {
+        document.getElementById('typed-text').classList.remove('show');
+      },
+      onStringTyped: function() {
+        document.getElementById('typed-text').classList.add('show');
+      }
+    });
+
+    // Mobile menu toggle
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
